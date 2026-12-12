@@ -1,15 +1,11 @@
-# git-issues — Claude operating notes
+# git-issues — agent operating notes
 
 A jj-native, agent-first issue tracker. CLI: `iss`. The project's
 own README is at `README.md`; what follows are the operating
-conventions Claude (and future subagents) need to know when
+conventions the agent (and future subagents) need to know when
 working in this repo.
 
-The standing rules from `~/p/rust-coding-agent-harness/CLAUDE.md`
-also apply (they live one level up the directory tree but we're
-not nested under that workspace; they apply by convention because
-this is part of the same effort). The most important one to
-re-read: **commit when a coherent unit of work is done; don't ask
+**Commit when a coherent unit of work is done; don't ask
 first.**
 
 ## Project shape today

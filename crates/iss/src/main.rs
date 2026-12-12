@@ -4108,7 +4108,7 @@ fn run_ls(
     } else {
         // Plain text: tab-separated, no header, silent on empty. The
         // 7-char id prefix is the documented human-display convention
-        // (CLAUDE.md).
+        // (AGENTS.md).
         //
         // v2.8 row (326bbf7): <id>\t<status>\t<priority>\t<type>\t<title>.
         // Priority renders as `P0`..`P4` when set, single dash `-`

@@ -222,7 +222,7 @@ pub enum Error {
     /// sentinel ref — it predates the v3 ref layout (a legacy v1
     /// `bugs` or v2 `issues` bookmark shape). jjforge no longer reads
     /// or migrates these in place: refuse with a clear message rather
-    /// than silently misreading a stale shape (per CLAUDE.md's "never
+    /// than silently misreading a stale shape (per AGENTS.md's "never
     /// silently read a stale shape"). The operator re-creates the
     /// issues on a current iss, or restores from a v3 backup.
     #[error(
